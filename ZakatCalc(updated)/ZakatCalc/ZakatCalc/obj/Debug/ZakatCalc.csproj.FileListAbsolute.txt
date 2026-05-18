@@ -1,0 +1,52 @@
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\bin\Debug\ZakatCalc.exe.config
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\bin\Debug\ZakatCalc.exe
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\bin\Debug\ZakatCalc.pdb
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.FormAdmin.resources
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.FormDonor.resources
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.FormLoginReg.resources
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.Properties.Resources.resources
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.ucLogin.resources
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.ucRegistration.resources
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.csproj.GenerateResource.cache
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.exe
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.pdb
+C:\Users\User\Desktop\CSharp\ZakatCalculator\ZakatCalc\obj\Debug\ZakatCalc.ucDonorProfile.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\bin\Debug\ZakatCalc.exe.config
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\bin\Debug\ZakatCalc.exe
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\bin\Debug\ZakatCalc.pdb
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.csproj.AssemblyReference.cache
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.FormAdmin.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.FormDonor.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.FormLoginReg.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.Properties.Resources.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucDonorProfile.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucLogin.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucRegistration.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.csproj.GenerateResource.cache
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.csproj.CoreCompileInputs.cache
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.exe
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.pdb
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucDonate.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucDonorHistory.resources
+C:\Users\Nahida Nusrat\OneDrive\Desktop\OOP2\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucZakatCalculator.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\bin\Debug\ZakatCalc.exe.config
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\bin\Debug\ZakatCalc.exe
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\bin\Debug\ZakatCalc.pdb
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.FormAdmin.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.FormDonor.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.FormLoginReg.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.Properties.Resources.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucDonate.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucDonorHistory.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucDonorProfile.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucLogin.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucRegistration.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.ucZakatCalculator.resources
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.csproj.GenerateResource.cache
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.exe
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.pdb
+C:\Users\User\Downloads\ZakatCalc(updated)\ZakatCalc\ZakatCalc\obj\Debug\ZakatCalc.exe.config
